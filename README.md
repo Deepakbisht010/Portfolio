@@ -35,15 +35,15 @@ Hi, I'm **Deepak Bisht**, a passionate developer who loves building web applicat
 
 ## 🛠️ Tech Stack
 
-- Frontend: HTML, CSS, JavaScript  
-- Backend: Node.js, Express  
-- Database: MySQL  
+- Frontend: HTML, CSS, JavaScript  ,React
+- Backend: Node.js, Express ,Supabase BAAS
+- Database: MySQL,Supabse
 
 ---
 
 ## 📬 Contact Me
 
-- 📧 Email: deepak@example.com  
+- 📧 Email: deepak4050@gmail.com  
 - 💻 GitHub: https://github.com/Deepakbisht010/
 
 ---
